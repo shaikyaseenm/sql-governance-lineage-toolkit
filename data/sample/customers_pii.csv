@@ -1,0 +1,5 @@
+customer_id,full_name,email,phone,account_tier,annual_contract_usd
+C-1001,Alice Mercer,alice.mercer@example.org,512-555-0142,Enterprise,125000
+C-1002,Devon Patel,devon.patel@example.net,469-555-0188,MidMarket,48000
+C-1003,Hannah Brooks,hannah.brooks@example.com,713-555-0199,Enterprise,210000
+C-1004,Liam Vance,liam.vance@example.org,210-555-0134,SMB,19500
