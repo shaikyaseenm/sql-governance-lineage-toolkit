@@ -8,7 +8,7 @@
 ## 1. Overview
 
 `sql-governance-lineage-toolkit` is a unified data governance and SQL performance engineering toolkit built in Python. It extracts table-level and column-level lineage graphs from SQL transformation models (CTEs, views, joins), performs downstream impact analysis and Mermaid graph exports, lints SQL anti-patterns, benchmarks unindexed table scans against indexed sargable queries using live SQLite `EXPLAIN QUERY PLAN`, enforces YAML-driven RBAC PII masking, generates a searchable Purview-inspired Data Catalog, and includes reference Terraform IaC templates.
-
+ 
 ## 2. Objectives
 
 - Automate table and column lineage discovery and blast-radius impact analysis across multi-layer SQL models.
