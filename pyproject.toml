@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sql-governance-lineage-toolkit"
+version = "0.1.0"
+description = "Data governance and SQL engineering toolkit providing SQL table/column lineage graphs, query-plan profiling, linting, RBAC PII masking, and cataloging."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2,<4.0",
+    "networkx>=3.2,<4.0",
+    "PyYAML>=6.0,<7.0",
+    "tabulate>=0.9,<1.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v"

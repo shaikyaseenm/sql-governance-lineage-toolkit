@@ -1,0 +1,42 @@
+datasets:
+  customers_pii:
+    owner: analytics-governance
+    domain: enterprise-crm
+    description: Customer master records containing sensitive contact attributes.
+    columns:
+      customer_id:
+        classification: PUBLIC
+        strategies:
+          admin: none
+          analyst: none
+          viewer: none
+      full_name:
+        classification: PII
+        strategies:
+          admin: none
+          analyst: sha256_hash
+          viewer: redact
+      email:
+        classification: PII
+        strategies:
+          admin: none
+          analyst: partial_email
+          viewer: redact
+      phone:
+        classification: PII
+        strategies:
+          admin: none
+          analyst: partial_phone
+          viewer: redact
+      account_tier:
+        classification: INTERNAL
+        strategies:
+          admin: none
+          analyst: none
+          viewer: none
+      annual_contract_usd:
+        classification: CONFIDENTIAL
+        strategies:
+          admin: none
+          analyst: none
+          viewer: redact
